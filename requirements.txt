@@ -1,0 +1,10 @@
+﻿streamlit
+numpy
+pandas
+scipy
+scikit-learn
+lightgbm
+matplotlib
+requests
+python-docx
+fpdf2

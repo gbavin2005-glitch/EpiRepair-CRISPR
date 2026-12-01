@@ -1,0 +1,22 @@
+﻿cff-version: 1.2.0
+message: "If you use EpiRepair-CRISPR in your research, please cite it as below."
+title: "EpiRepair-CRISPR: A Multi-Modal Epigenome- and DNA-Repair-Aware Machine Learning Platform for Therapeutic CRISPR-Cas9 Guide Design, High-Fidelity Nuclease Calibration, and Error-Rate Auditing"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/gbavin2005-glitch/EpiRepair-CRISPR"
+authors:
+  - family-names: "G"
+    given-names: "Bavin"
+    affiliation: "Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India"
+  - family-names: "R"
+    given-names: "Sermaraja"
+    affiliation: "Saveetha Institute of Medical and Technical Sciences (SIMATS), Chennai, India"
+keywords:
+  - CRISPR-Cas9
+  - sgRNA design
+  - Epigenomics
+  - MMEJ
+  - Off-target specificity
+  - LightGBM
+  - Gene therapy
